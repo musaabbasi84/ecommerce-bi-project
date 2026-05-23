@@ -1,0 +1,41 @@
+product_id,product_name,category,brand,cost_price,selling_price
+P001,Samsung Galaxy A55 5G,Mobile Phones,Samsung,68000,85000
+P002,Samsung Galaxy S24 Ultra,Mobile Phones,Samsung,195000,245000
+P003,Apple iPhone 15 Pro Max,Mobile Phones,Apple,280000,350000
+P004,Apple iPhone 15,Mobile Phones,Apple,150000,190000
+P005,Xiaomi Redmi Note 13 Pro,Mobile Phones,Xiaomi,42000,55000
+P006,Xiaomi 14 Ultra,Mobile Phones,Xiaomi,110000,140000
+P007,Infinix Note 40 Pro,Mobile Phones,Infinix,28000,38000
+P008,Infinix Hot 40i,Mobile Phones,Infinix,18000,25000
+P009,Samsung Galaxy M34 5G,Mobile Phones,Samsung,52000,65000
+P010,Apple iPhone 14 Plus,Mobile Phones,Apple,135000,170000
+P011,Samsung 45W Super Fast Charger,Accessories,Samsung,2800,4500
+P012,Apple AirPods Pro (2nd Gen),Accessories,Apple,45000,58000
+P013,Xiaomi Redmi Buds 5 Pro,Accessories,Xiaomi,5500,8500
+P014,Tempered Glass Screen Protector,Accessories,Generic,250,599
+P015,Samsung Galaxy Watch 6,Accessories,Samsung,38000,50000
+P016,Gul Ahmed Men's Lawn Suit,Fashion - Men,Gul Ahmed,1800,3200
+P017,Khaadi Men's Kurta Shalwar,Fashion - Men,Khaadi,2500,4800
+P018,Sapphire Men's Chino Trousers,Fashion - Men,Sapphire,1200,2800
+P019,Breakout Men's Casual Shirt,Fashion - Men,Breakout,800,1800
+P020,Outfitters Men's Denim Jacket,Fashion - Men,Outfitters,3500,6500
+P021,Khaadi Women's Printed Lawn 3PC,Fashion - Women,Khaadi,2800,5500
+P022,Gul Ahmed Women's Embroidered Chiffon,Fashion - Women,Gul Ahmed,4500,8500
+P023,Sapphire Women's Formal Kurta,Fashion - Women,Sapphire,2200,4200
+P024,Maria B. Lawn Collection 3PC,Fashion - Women,Maria B.,5500,10500
+P025,Limelight Women's Summer Kurti,Fashion - Women,Limelight,1200,2400
+P026,Haier 1.5 Ton Inverter AC,Home Appliances,Haier,62000,85000
+P027,Dawlance 14 CFT Refrigerator,Home Appliances,Dawlance,52000,72000
+P028,Kenwood Chef 1.5 Ton AC,Home Appliances,Kenwood,68000,92000
+P029,Haier Automatic Washing Machine 8kg,Home Appliances,Haier,38000,52000
+P030,Dawlance Microwave Oven 25L,Home Appliances,Dawlance,12000,18000
+P031,Kenwood Electric Kettle 1.8L,Home Appliances,Kenwood,2500,4200
+P032,"Haier 55"" 4K Smart TV",Home Appliances,Haier,75000,98000
+P033,Dove Beauty Cream 250ml,Beauty & Personal Care,Dove,450,850
+P034,Pond's White Beauty Day Cream 50g,Beauty & Personal Care,Pond's,380,720
+P035,Pantene Pro-V Shampoo 360ml,Beauty & Personal Care,Pantene,480,920
+P036,L'Oreal Paris Revitalift Serum,Beauty & Personal Care,L'Oreal,2200,3800
+P037,Braun Series 5 Electric Shaver,Beauty & Personal Care,Braun,8500,13500
+P038,Samsons Group Office Chair Ergonomic,Lifestyle,Samsons,8500,14000
+P039,NutriPak Whey Protein 2kg,Lifestyle,NutriPak,4800,7500
+P040,Philips Air Fryer HD9270,Lifestyle,Philips,18000,26000

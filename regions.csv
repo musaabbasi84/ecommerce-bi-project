@@ -1,0 +1,16 @@
+region_id,region_name,city,country_group
+R001,Punjab,Lahore,Pakistan
+R002,Punjab,Faisalabad,Pakistan
+R003,Punjab,Multan,Pakistan
+R004,Punjab,Rawalpindi,Pakistan
+R005,Punjab,Gujranwala,Pakistan
+R006,Punjab,Sialkot,Pakistan
+R007,Sindh,Karachi,Pakistan
+R008,Sindh,Hyderabad,Pakistan
+R009,Sindh,Sukkur,Pakistan
+R010,KPK,Peshawar,Pakistan
+R011,KPK,Mardan,Pakistan
+R012,KPK,Abbottabad,Pakistan
+R013,Balochistan,Quetta,Pakistan
+R014,Diaspora,London,UK
+R015,Diaspora,Dubai,UAE

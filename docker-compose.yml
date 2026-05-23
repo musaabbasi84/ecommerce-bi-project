@@ -1,0 +1,64 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Pakistan E-Commerce BI — Docker Compose (App + PostgreSQL)
+# Usage: docker compose up --build
+# ─────────────────────────────────────────────────────────────────────────────
+
+version: "3.9"
+
+services:
+
+  # ── PostgreSQL database ──────────────────────────────────────────────────
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB:       pk_ecommerce_bi
+      POSTGRES_USER:     postgres
+      POSTGRES_PASSWORD: postgres_dev_pw
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/01_schema.sql   # auto-applied on first run
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── ETL + loader (runs once, then exits) ────────────────────────────────
+  etl:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST:     db
+      DB_PORT:     5432
+      DB_NAME:     pk_ecommerce_bi
+      DB_USER:     postgres
+      DB_PASSWORD: postgres_dev_pw
+    command: >
+      sh -c "python etl_pipeline.py &&
+             python validate_pipeline.py &&
+             python db_loader.py"
+    restart: "no"
+
+  # ── Streamlit dashboard ──────────────────────────────────────────────────
+  dashboard:
+    build: .
+    depends_on:
+      - etl
+    ports:
+      - "8501:8501"
+    environment:
+      DB_HOST:     db
+      DB_PORT:     5432
+      DB_NAME:     pk_ecommerce_bi
+      DB_USER:     postgres
+      DB_PASSWORD: postgres_dev_pw
+    restart: unless-stopped
+    command: streamlit run streamlit_dashboard.py
+
+volumes:
+  pgdata:
