@@ -1,13 +1,23 @@
 # 🇵🇰 Pakistan E-Commerce BI System
 
-> **End-to-end Business Intelligence pipeline** for a mid-sized Pakistani e-commerce company —
-> from synthetic data generation through PostgreSQL, Python ETL, SQL analytics, to an interactive
-> Streamlit dashboard. Portfolio-grade, production-structured, interview-ready.
+> **End-to-end Business Intelligence pipeline** for a mid-sized Pakistani e-commerce company, built with Python, PostgreSQL, SQL, ETL, and Streamlit.
+
+🚀 **Live Dashboard:** [View Interactive Dashboard](https://ecommerce-bi-project-ncvo3pyoaedrhartpkzwj8.streamlit.app/)
+
+📊 **Project Highlights**
+- **PKR 67.7M** Total Revenue
+- **PKR 12.4M** Total Profit
+- **18.4%** Profit Margin
+- **650** Orders Analyzed
+- **150** Customers
+- **40** Products Across 7 Categories
+- **32/32** Data Validation Checks Passed
+
+**Tech Stack:** Python · Pandas · PostgreSQL · SQL · Streamlit · Plotly · Docker
 
 ---
 
 ## 📊 Live Stats (Seed 42 — fully reproducible)
-
 | Metric | Value |
 |---|---|
 | Total Revenue (delivered) | **PKR 67.7 Million** |
