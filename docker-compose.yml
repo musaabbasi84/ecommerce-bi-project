@@ -14,7 +14,7 @@ services:
     environment:
       POSTGRES_DB:       pk_ecommerce_bi
       POSTGRES_USER:     postgres
-      POSTGRES_PASSWORD: postgres_dev_pw
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
     ports:
       - "5432:5432"
     volumes:
@@ -37,7 +37,7 @@ services:
       DB_PORT:     5432
       DB_NAME:     pk_ecommerce_bi
       DB_USER:     postgres
-      DB_PASSWORD: postgres_dev_pw
+      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
     command: >
       sh -c "python etl_pipeline.py &&
              python validate_pipeline.py &&
@@ -56,7 +56,7 @@ services:
       DB_PORT:     5432
       DB_NAME:     pk_ecommerce_bi
       DB_USER:     postgres
-      DB_PASSWORD: postgres_dev_pw
+      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD}
     restart: unless-stopped
     command: streamlit run streamlit_dashboard.py
 
